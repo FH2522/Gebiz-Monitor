@@ -35,7 +35,7 @@
     {
       "title": "PART A: BUILDING WORKS AT PROJECT FJ (TOTAL: 812 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
       "doc_no": "HDB000ETT26000176",
-      "close_date": "07 Dec 2026 04:00PM",
+      "close_date": "22 Dec 2026 04:00PM",
       "published": "28 Sep 2026 04:35PM",
       "status": "Open",
       "agency": "Housing and Development Board",
@@ -47,28 +47,6 @@
       "project_codes": [
         "FJ"
       ]
-    },
-    {
-      "title": "PROJ 1 PT A: BLDG WORKS AT PROJ DS (TOTAL: 235 DUS ) PT B: CONTINGENCY WORKS PROJ 2 PT A: BLDG WORKS AT PROJ DP (TOTAL: 1271 DUS ) PT B:CONTINGENY WORKS",
-      "doc_no": "HDB000ETT26000170",
-      "close_date": "01 Dec 2026 04:00PM",
-      "published": "23 Sep 2026 06:50PM",
-      "status": "Open",
-      "agency": "Housing and Development Board",
-      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000170",
-      "tender_type": "building_works",
-      "respondents": [],
-      "added": "26 Oct 2026, 15:09",
-      "project_code": "DS",
-      "du_count": 235,
-      "requires_option_b": false,
-      "hdb_verified": true,
-      "project_codes": [
-        "DS",
-        "DP"
-      ],
-      "respondents_complete": true,
-      "under_evaluation": false
     }
   ],
   "closed": [
@@ -3982,10 +3960,446 @@
       ],
       "added": "22 Nov 2026, 03:44",
       "project_codes": []
+    },
+    {
+      "title": "PROJ 1 PT A: BLDG WORKS AT PROJ DS (TOTAL: 235 DUS ) PT B: CONTINGENCY WORKS PROJ 2 PT A: BLDG WORKS AT PROJ DP (TOTAL: 1271 DUS ) PT B:CONTINGENY WORKS",
+      "doc_no": "HDB000ETT26000170",
+      "close_date": "01 Dec 2026 04:00PM",
+      "published": "23 Sep 2026 06:50PM",
+      "status": "Closed",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000170",
+      "tender_type": "building_works",
+      "contract_category": "building_works",
+      "term_kind": null,
+      "hdb_verified": true,
+      "requires_option_b": false,
+      "respondents_expected": 12,
+      "prices_withheld_pending_award": false,
+      "respondents_complete": true,
+      "two_envelope": false,
+      "under_evaluation": true,
+      "respondents": [
+        {
+          "name": "UNISON CONSTRUCTION PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 68310000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 68310000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 241490000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 241490000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 619600000.0,
+          "price_pending": false
+        },
+        {
+          "name": "HI-TEK CONSTRUCTION PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 68700000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 69500000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 249200000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 252000000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 639400000.0,
+          "price_pending": false
+        },
+        {
+          "name": "VICO CONSTRUCTION PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 68040777.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 68440777.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 255623000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 257623000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 649727554.0,
+          "price_pending": false
+        },
+        {
+          "name": "STRAITS CONSTRUCTION SINGAPORE PRIVATE LIMITED",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 73500000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 73809000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 250700000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 254260000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 652269000.0,
+          "price_pending": false
+        },
+        {
+          "name": "QINGJIAN INTERNATIONAL (SOUTH PACIFIC) GROUP DEVELOPMENT CO., PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 72400000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 73000000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 255600000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 257600000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 658600000.0,
+          "price_pending": false
+        },
+        {
+          "name": "CHIU TENG CONSTRUCTION CO. PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 72600000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 73600000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 256000000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 258000000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 660200000.0,
+          "price_pending": false
+        },
+        {
+          "name": "CHIP ENG SENG CONTRACTORS (1988) PTE LTD",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 74500000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 75300000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 268200000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 271900000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 689900000.0,
+          "price_pending": false
+        },
+        {
+          "name": "RICH CONSTRUCTION COMPANY PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 78000000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 78500000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 267800000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 270300000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 694600000.0,
+          "price_pending": false
+        },
+        {
+          "name": "LC&T BUILDER (1971) PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 75100000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 75800000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 272900000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 276100000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 699900000.0,
+          "price_pending": false
+        },
+        {
+          "name": "PRECISE DEVELOPMENT PTE. LTD.",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 76670000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 77337000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 276618000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 279818000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 710443000.0,
+          "price_pending": false
+        },
+        {
+          "name": "H P CONSTRUCTION & ENGINEERING PTE LTD",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 80900000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 81100000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 276500000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 279000000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 717500000.0,
+          "price_pending": false
+        },
+        {
+          "name": "KAY LIM CONSTRUCTION & TRADING PTE LTD",
+          "shortlisted": true,
+          "bid_items": [
+            {
+              "item_no": 1,
+              "project": "DS",
+              "option": "A",
+              "price": 87390000.0
+            },
+            {
+              "item_no": 2,
+              "project": "DS",
+              "option": "B",
+              "price": 87930000.0
+            },
+            {
+              "item_no": 3,
+              "project": "DP",
+              "option": "A",
+              "price": 286200000.0
+            },
+            {
+              "item_no": 4,
+              "project": "DP",
+              "option": "B",
+              "price": 288900000.0
+            }
+          ],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": 750420000.0,
+          "price_pending": false
+        }
+      ],
+      "added": "01 Dec 2026, 23:41",
+      "project_code": "DS",
+      "project_codes": [
+        "DS",
+        "DP"
+      ],
+      "du_count": 235
     }
   ],
-  "last_updated": "01 Dec 2026, 08:07:09",
-  "run_count": 139,
+  "last_updated": "01 Dec 2026, 23:41:34",
+  "run_count": 140,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
