@@ -1095,7 +1095,7 @@
       "doc_no": "HDB000ETT26000116",
       "close_date": "14 Sep 2026 04:00PM",
       "published": "29 Jun 2026 04:50PM",
-      "status": "Closed",
+      "status": "Awarded",
       "agency": "Housing and Development Board",
       "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000116",
       "tender_type": "building_works",
@@ -1525,13 +1525,25 @@
       "requires_option_b": true,
       "hdb_verified": true,
       "two_envelope": false,
-      "under_evaluation": true,
+      "under_evaluation": false,
       "project_code": "DU",
       "du_count": 1695,
       "project_codes": [
         "DU"
       ],
-      "prices_withheld_pending_award": false
+      "prices_withheld_pending_award": false,
+      "awarded_to": "HO LEE CONSTRUCTION PTE LTD",
+      "awarded_value": 319900000.0,
+      "awarded_date": "04 Dec 2026",
+      "awarded_items": [
+        {
+          "item_no": 2,
+          "option": "B",
+          "project": "DU",
+          "awarded_value": 319900000.0
+        }
+      ],
+      "award_confirmed": true
     },
     {
       "title": "PART A : BUILDING WORKS AT PROJECT BV (TOTAL: 438 DWELLING UNITS ); PART B : CONTINGENCY WORKS",
@@ -4398,8 +4410,8 @@
       "du_count": 235
     }
   ],
-  "last_updated": "09 Dec 2026, 21:22:23",
-  "run_count": 157,
+  "last_updated": "10 Dec 2026, 12:33:04",
+  "run_count": 158,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
