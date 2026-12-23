@@ -688,8 +688,7 @@
       "project_codes": [
         "GY"
       ],
-      "prices_withheld_pending_award": false,
-      "under_evaluation": true
+      "prices_withheld_pending_award": false
     },
     {
       "title": "PART A: BUILDING WORKS AT PROJECT CM-CN (TOTAL: 1,890 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
@@ -1131,8 +1130,7 @@
       "project_codes": [
         "CM-CN"
       ],
-      "prices_withheld_pending_award": false,
-      "under_evaluation": true
+      "prices_withheld_pending_award": false
     },
     {
       "title": "PART A: BUILDING WORKS AT PROJECT DU (TOTAL: 1,695 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
@@ -3246,7 +3244,6 @@
       "term_kind": null,
       "hdb_verified": true,
       "requires_option_b": true,
-      "under_evaluation": true,
       "respondents": [
         {
           "name": "CHIU TENG CONSTRUCTION CO. PTE. LTD.",
@@ -3493,7 +3490,6 @@
       "term_kind": null,
       "hdb_verified": true,
       "requires_option_b": true,
-      "under_evaluation": true,
       "respondents": [
         {
           "name": "CHANG HUA CONSTRUCTION PTE LTD",
@@ -3898,7 +3894,6 @@
       "prices_withheld_pending_award": true,
       "two_envelope": true,
       "respondents_complete": true,
-      "under_evaluation": true,
       "respondents": [
         {
           "name": "HL BUILDING MATERIALS PTE. LTD.",
@@ -3966,7 +3961,6 @@
       "prices_withheld_pending_award": true,
       "two_envelope": true,
       "respondents_complete": true,
-      "under_evaluation": true,
       "respondents": [
         {
           "name": "HL BUILDING MATERIALS PTE. LTD.",
@@ -4034,7 +4028,6 @@
       "prices_withheld_pending_award": false,
       "respondents_complete": true,
       "two_envelope": false,
-      "under_evaluation": true,
       "respondents": [
         {
           "name": "UNISON CONSTRUCTION PTE. LTD.",
@@ -4454,8 +4447,8 @@
       "du_count": 235
     }
   ],
-  "last_updated": "23 Dec 2026, 15:08:27",
-  "run_count": 198,
+  "last_updated": "23 Dec 2026, 23:09:08",
+  "run_count": 199,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
