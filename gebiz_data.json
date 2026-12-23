@@ -17,22 +17,6 @@
       ]
     },
     {
-      "title": "PART A: BUILDING WORKS AT PROJECT EG AND PARK (TOTAL: 2,234 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
-      "doc_no": "HDB000ETT26000174",
-      "close_date": "23 Dec 2026 04:00PM",
-      "published": "30 Sep 2026 03:50PM",
-      "status": "Open",
-      "agency": "Housing and Development Board",
-      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000174",
-      "tender_type": "building_works",
-      "added": "26 Oct 2026, 15:07",
-      "project_code": "EG",
-      "du_count": 2234,
-      "project_codes": [
-        "EG"
-      ]
-    },
-    {
       "title": "PART A: BUILDING WORKS AT PROJECT EW (TOTAL: 779 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
       "doc_no": "HDB000ETT26000212",
       "close_date": "22 Jan 2027 04:00PM",
@@ -688,7 +672,8 @@
       "project_codes": [
         "GY"
       ],
-      "prices_withheld_pending_award": false
+      "prices_withheld_pending_award": false,
+      "under_evaluation": true
     },
     {
       "title": "PART A: BUILDING WORKS AT PROJECT CM-CN (TOTAL: 1,890 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
@@ -1130,7 +1115,8 @@
       "project_codes": [
         "CM-CN"
       ],
-      "prices_withheld_pending_award": false
+      "prices_withheld_pending_award": false,
+      "under_evaluation": true
     },
     {
       "title": "PART A: BUILDING WORKS AT PROJECT DU (TOTAL: 1,695 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
@@ -3475,7 +3461,8 @@
       "respondents_expected": 11,
       "respondents_complete": false,
       "two_envelope": false,
-      "prices_withheld_pending_award": false
+      "prices_withheld_pending_award": false,
+      "under_evaluation": true
     },
     {
       "title": "PART A: BUILDING WORKS AT PROJECT EN (TOTAL: 460 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
@@ -3875,7 +3862,8 @@
       "respondents_expected": 17,
       "respondents_complete": true,
       "two_envelope": false,
-      "prices_withheld_pending_award": false
+      "prices_withheld_pending_award": false,
+      "under_evaluation": true
     },
     {
       "title": "TENDER FOR TERM CONTRACT FOR THE PRODUCTION, SUPPLY AND DELIVERY OF PRECAST PREFABRICATED BATHROOM UNIT (PBU) TO VARIOUS HDB BUILDING SITES (BATCH 2)",
@@ -3942,7 +3930,8 @@
         }
       ],
       "added": "22 Nov 2026, 03:44",
-      "project_codes": []
+      "project_codes": [],
+      "under_evaluation": true
     },
     {
       "title": "TENDER FOR TERM CONTRACT FOR THE PRODUCTION, SUPPLY AND DELIVERY OF PRECAST PREFABRICATED BATHROOM UNIT (PBU) TO VARIOUS HDB BUILDING SITES (BATCH 1)",
@@ -4009,7 +3998,8 @@
         }
       ],
       "added": "22 Nov 2026, 03:44",
-      "project_codes": []
+      "project_codes": [],
+      "under_evaluation": true
     },
     {
       "title": "PROJ 1 PT A: BLDG WORKS AT PROJ DS (TOTAL: 235 DUS ) PT B: CONTINGENCY WORKS PROJ 2 PT A: BLDG WORKS AT PROJ DP (TOTAL: 1271 DUS ) PT B:CONTINGENY WORKS",
@@ -4444,11 +4434,120 @@
         "DS",
         "DP"
       ],
-      "du_count": 235
+      "du_count": 235,
+      "under_evaluation": true
+    },
+    {
+      "title": "PART A: BUILDING WORKS AT PROJECT EG AND PARK (TOTAL: 2,234 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
+      "doc_no": "HDB000ETT26000174",
+      "close_date": "23 Dec 2026 04:00PM",
+      "published": "30 Sep 2026 03:50PM",
+      "status": "Closed",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000174",
+      "tender_type": "building_works",
+      "contract_category": "building_works",
+      "term_kind": null,
+      "hdb_verified": true,
+      "requires_option_b": true,
+      "respondents_expected": 9,
+      "prices_withheld_pending_award": true,
+      "two_envelope": true,
+      "respondents_complete": true,
+      "under_evaluation": true,
+      "respondents": [
+        {
+          "name": "CHINA CONSTRUCTION (SOUTH PACIFIC) DEVELOPMENT CO. PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "CHIP ENG SENG CONTRACTORS (1988) PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "CHIU TENG CONSTRUCTION CO. PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "HI-TEK CONSTRUCTION PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "KWAN YONG CONSTRUCTION PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "QINGJIAN INTERNATIONAL (SOUTH PACIFIC) GROUP DEVELOPMENT CO., PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "TEAMBUILD ENGINEERING & CONSTRUCTION PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "VICO CONSTRUCTION PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "WELLTECH CONSTRUCTION PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        }
+      ],
+      "added": "24 Dec 2026, 04:55",
+      "project_code": "EG",
+      "project_codes": [
+        "EG"
+      ],
+      "du_count": 2234
     }
   ],
-  "last_updated": "23 Dec 2026, 23:09:08",
-  "run_count": 199,
+  "last_updated": "24 Dec 2026, 04:57:11",
+  "run_count": 200,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
