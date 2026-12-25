@@ -1115,8 +1115,7 @@
       "project_codes": [
         "CM-CN"
       ],
-      "prices_withheld_pending_award": false,
-      "under_evaluation": true
+      "prices_withheld_pending_award": false
     },
     {
       "title": "PART A: BUILDING WORKS AT PROJECT DU (TOTAL: 1,695 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
@@ -4546,8 +4545,8 @@
       "du_count": 2234
     }
   ],
-  "last_updated": "25 Dec 2026, 16:00:00",
-  "run_count": 206,
+  "last_updated": "25 Dec 2026, 23:35:43",
+  "run_count": 207,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
