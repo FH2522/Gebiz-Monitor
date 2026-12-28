@@ -1,22 +1,6 @@
 {
   "open": [
     {
-      "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
-      "doc_no": "HDB000ETT26000175",
-      "close_date": "28 Dec 2026 04:00PM",
-      "published": "30 Sep 2026 04:50PM",
-      "status": "Open",
-      "agency": "Housing and Development Board",
-      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000175",
-      "tender_type": "building_works",
-      "added": "26 Oct 2026, 15:07",
-      "project_code": "EH",
-      "du_count": 834,
-      "project_codes": [
-        "EH"
-      ]
-    },
-    {
       "title": "PART A: BUILDING WORKS AT PROJECT EW (TOTAL: 779 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
       "doc_no": "HDB000ETT26000212",
       "close_date": "22 Jan 2027 04:00PM",
@@ -4564,10 +4548,136 @@
         "EG"
       ],
       "du_count": 2234
+    },
+    {
+      "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
+      "doc_no": "HDB000ETT26000175",
+      "close_date": "28 Dec 2026 04:00PM",
+      "published": "30 Sep 2026 04:50PM",
+      "status": "Closed",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000175",
+      "tender_type": "building_works",
+      "contract_category": "building_works",
+      "term_kind": null,
+      "hdb_verified": true,
+      "requires_option_b": true,
+      "respondents_expected": 11,
+      "prices_withheld_pending_award": true,
+      "two_envelope": true,
+      "respondents_complete": true,
+      "under_evaluation": true,
+      "respondents": [
+        {
+          "name": "CHINA CONSTRUCTION (SOUTH PACIFIC) DEVELOPMENT CO. PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "CHIP ENG SENG CONTRACTORS (1988) PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "CHIU TENG CONSTRUCTION CO. PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "DEBENHO PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "EXPAND CONSTRUCTION PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "KWAN YONG CONSTRUCTION PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "QINGJIAN INTERNATIONAL (SOUTH PACIFIC) GROUP DEVELOPMENT CO., PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "STRAITS CONSTRUCTION SINGAPORE PRIVATE LIMITED",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "TEAMBUILD ENGINEERING & CONSTRUCTION PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "VICO CONSTRUCTION PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "WELLTECH CONSTRUCTION PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        }
+      ],
+      "added": "29 Dec 2026, 02:36",
+      "project_code": "EH",
+      "project_codes": [
+        "EH"
+      ],
+      "du_count": 834
     }
   ],
-  "last_updated": "28 Dec 2026, 15:48:53",
-  "run_count": 219,
+  "last_updated": "29 Dec 2026, 02:37:54",
+  "run_count": 220,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
