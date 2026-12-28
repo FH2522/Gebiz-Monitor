@@ -75,6 +75,26 @@
         "EM"
       ],
       "du_count": 976
+    },
+    {
+      "title": "PART A: BUILDING WORKS AT PROJECT HJ (TOTAL: 535 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
+      "doc_no": "HDB000ETT26000226",
+      "close_date": "09 Feb 2027 04:00PM",
+      "published": "28 Dec 2026 09:35AM",
+      "status": "Open",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000226",
+      "tender_type": "building_works",
+      "contract_category": "building_works",
+      "term_kind": null,
+      "under_evaluation": false,
+      "hdb_verified": true,
+      "added": "28 Dec 2026, 15:46",
+      "project_code": "HJ",
+      "project_codes": [
+        "HJ"
+      ],
+      "du_count": 535
     }
   ],
   "closed": [
@@ -4546,8 +4566,8 @@
       "du_count": 2234
     }
   ],
-  "last_updated": "28 Dec 2026, 08:41:59",
-  "run_count": 218,
+  "last_updated": "28 Dec 2026, 15:48:53",
+  "run_count": 219,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
