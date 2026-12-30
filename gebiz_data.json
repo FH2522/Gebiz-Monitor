@@ -79,6 +79,46 @@
         "HJ"
       ],
       "du_count": 535
+    },
+    {
+      "title": "PART A: BUILDING WORKS AT PROJECT FB PART II (TOTAL: 940 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
+      "doc_no": "HDB000ETT26000231",
+      "close_date": "10 Feb 2027 04:00PM",
+      "published": "30 Dec 2026 12:50PM",
+      "status": "Open",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000231",
+      "tender_type": "building_works",
+      "contract_category": "building_works",
+      "term_kind": null,
+      "under_evaluation": false,
+      "hdb_verified": true,
+      "added": "30 Dec 2026, 19:36",
+      "project_code": "FB",
+      "project_codes": [
+        "FB"
+      ],
+      "du_count": 940
+    },
+    {
+      "title": "PART A: BUILDING WORKS AT PROJECT FB PART I (TOTAL: 1,034 DWELLING UNITS ); PART B: CONTINGENCY WORKS",
+      "doc_no": "HDB000ETT26000230",
+      "close_date": "11 Feb 2027 04:00PM",
+      "published": "30 Dec 2026 12:50PM",
+      "status": "Open",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000230",
+      "tender_type": "building_works",
+      "contract_category": "building_works",
+      "term_kind": null,
+      "under_evaluation": false,
+      "hdb_verified": true,
+      "added": "30 Dec 2026, 19:36",
+      "project_code": "FB",
+      "project_codes": [
+        "FB"
+      ],
+      "du_count": 1034
     }
   ],
   "closed": [
@@ -4676,8 +4716,8 @@
       "du_count": 834
     }
   ],
-  "last_updated": "30 Dec 2026, 11:45:04",
-  "run_count": 225,
+  "last_updated": "30 Dec 2026, 19:38:27",
+  "run_count": 226,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
