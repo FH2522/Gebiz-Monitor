@@ -3910,142 +3910,6 @@
       "under_evaluation": true
     },
     {
-      "title": "TENDER FOR TERM CONTRACT FOR THE PRODUCTION, SUPPLY AND DELIVERY OF PRECAST PREFABRICATED BATHROOM UNIT (PBU) TO VARIOUS HDB BUILDING SITES (BATCH 2)",
-      "doc_no": "HDB000ETT26000151",
-      "close_date": "26 Oct 2026 04:00PM",
-      "published": "28 Aug 2026 01:35PM",
-      "status": "Closed",
-      "agency": "Housing and Development Board",
-      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000151",
-      "tender_type": "pbu",
-      "contract_category": "term_contract",
-      "term_kind": "pbu",
-      "hdb_verified": true,
-      "requires_option_b": false,
-      "respondents_expected": 5,
-      "prices_withheld_pending_award": true,
-      "two_envelope": true,
-      "respondents_complete": true,
-      "respondents": [
-        {
-          "name": "HL BUILDING MATERIALS PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "INTEGRATED PRECAST SOLUTIONS PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "PRECAST CONCRETE PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "SUNWAY CONCRETE PRODUCTS (S) PTE LTD",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "SYSCON PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        }
-      ],
-      "added": "22 Nov 2026, 03:44",
-      "project_codes": [],
-      "under_evaluation": true
-    },
-    {
-      "title": "TENDER FOR TERM CONTRACT FOR THE PRODUCTION, SUPPLY AND DELIVERY OF PRECAST PREFABRICATED BATHROOM UNIT (PBU) TO VARIOUS HDB BUILDING SITES (BATCH 1)",
-      "doc_no": "HDB000ETT26000152",
-      "close_date": "26 Oct 2026 04:00PM",
-      "published": "28 Aug 2026 10:20AM",
-      "status": "Closed",
-      "agency": "Housing and Development Board",
-      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000152",
-      "tender_type": "pbu",
-      "contract_category": "term_contract",
-      "term_kind": "pbu",
-      "hdb_verified": true,
-      "requires_option_b": false,
-      "respondents_expected": 5,
-      "prices_withheld_pending_award": true,
-      "two_envelope": true,
-      "respondents_complete": true,
-      "respondents": [
-        {
-          "name": "HL BUILDING MATERIALS PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "INTEGRATED PRECAST SOLUTIONS PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "PRECAST CONCRETE PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "SUNWAY CONCRETE PRODUCTS (S) PTE LTD",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        },
-        {
-          "name": "SYSCON PTE. LTD.",
-          "shortlisted": null,
-          "bid_items": [],
-          "opt_a": null,
-          "opt_b": null,
-          "total_price": null,
-          "price_pending": true
-        }
-      ],
-      "added": "22 Nov 2026, 03:44",
-      "project_codes": [],
-      "under_evaluation": true
-    },
-    {
       "title": "PROJ 1 PT A: BLDG WORKS AT PROJ DS (TOTAL: 235 DUS ) PT B: CONTINGENCY WORKS PROJ 2 PT A: BLDG WORKS AT PROJ DP (TOTAL: 1271 DUS ) PT B:CONTINGENY WORKS",
       "doc_no": "HDB000ETT26000170",
       "close_date": "01 Dec 2026 04:00PM",
@@ -4714,10 +4578,146 @@
         "EH"
       ],
       "du_count": 834
+    },
+    {
+      "title": "TENDER FOR TERM CONTRACT FOR THE PRODUCTION, SUPPLY AND DELIVERY OF PRECAST PREFABRICATED BATHROOM UNIT (PBU) TO VARIOUS HDB BUILDING SITES (BATCH 2)",
+      "doc_no": "HDB000ETT26000151",
+      "close_date": "26 Oct 2026 04:00PM",
+      "published": "28 Aug 2026 01:35PM",
+      "status": "Closed",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000151",
+      "tender_type": "pbu",
+      "contract_category": "term_contract",
+      "term_kind": "pbu",
+      "hdb_verified": true,
+      "requires_option_b": false,
+      "respondents_expected": 5,
+      "prices_withheld_pending_award": true,
+      "two_envelope": true,
+      "respondents_complete": true,
+      "under_evaluation": true,
+      "respondents": [
+        {
+          "name": "HL BUILDING MATERIALS PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "INTEGRATED PRECAST SOLUTIONS PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "PRECAST CONCRETE PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "SUNWAY CONCRETE PRODUCTS (S) PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "SYSCON PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        }
+      ],
+      "added": "31 Dec 2026, 08:32",
+      "project_codes": []
+    },
+    {
+      "title": "TENDER FOR TERM CONTRACT FOR THE PRODUCTION, SUPPLY AND DELIVERY OF PRECAST PREFABRICATED BATHROOM UNIT (PBU) TO VARIOUS HDB BUILDING SITES (BATCH 1)",
+      "doc_no": "HDB000ETT26000152",
+      "close_date": "26 Oct 2026 04:00PM",
+      "published": "28 Aug 2026 10:20AM",
+      "status": "Closed",
+      "agency": "Housing and Development Board",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=HDB000ETT26000152",
+      "tender_type": "pbu",
+      "contract_category": "term_contract",
+      "term_kind": "pbu",
+      "hdb_verified": true,
+      "requires_option_b": false,
+      "respondents_expected": 5,
+      "prices_withheld_pending_award": true,
+      "two_envelope": true,
+      "respondents_complete": true,
+      "under_evaluation": true,
+      "respondents": [
+        {
+          "name": "HL BUILDING MATERIALS PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "INTEGRATED PRECAST SOLUTIONS PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "PRECAST CONCRETE PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "SUNWAY CONCRETE PRODUCTS (S) PTE LTD",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        },
+        {
+          "name": "SYSCON PTE. LTD.",
+          "shortlisted": null,
+          "bid_items": [],
+          "opt_a": null,
+          "opt_b": null,
+          "total_price": null,
+          "price_pending": true
+        }
+      ],
+      "added": "31 Dec 2026, 08:33",
+      "project_codes": []
     }
   ],
-  "last_updated": "31 Dec 2026, 03:09:21",
-  "run_count": 227,
+  "last_updated": "31 Dec 2026, 08:33:03",
+  "run_count": 228,
   "cancelled": [
     {
       "title": "PROJECT 1: BUILDING WORKS AT PROJECT EH (TOTAL: 834 DWELLING UNITS ); PROJECT 2: ROAD IMPROVEMENT AND INFRASTRUCTURE WORKS AT PROJECT EH",
